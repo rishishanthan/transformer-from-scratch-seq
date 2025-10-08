@@ -28,10 +28,30 @@ A faithful “from-scratch” implementation of the **Transformer** architecture
 
 ---
 
+## 🧾 requirements.txt
+```txt
+torch==2.4.1
+numpy==2.1.3
+pandas==2.2.3
+matplotlib==3.9.3
+seaborn==0.13.2
+scikit-learn==1.5.2
+tqdm==4.66.5
+```
+
+---
+
 ## 📌 Insights
 - Proper masking (pad & causal) is crucial for stable training
 - Warmup + cosine schedule helps initial convergence
 - LayerNorm placement (Pre-Norm) can improve gradient flow on deeper stacks
+
+---
+
+## 📁 Dataset
+The dataset is in the repo.
+
+---
 
 ## 📊 Results
 All the results including, test, train, validation, corellations are in the notebook.
